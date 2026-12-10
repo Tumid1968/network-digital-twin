@@ -1,0 +1,10 @@
+python=3.13.5
+numpy=2.5.5
+matplotlib=3.11.2
+platform=Windows-11-10.0.26300-SP0
+processes=12
+duration_train+validation_simulation_s=19.6
+duration_tests_A,_B,_sensitivity_simulation_s=14.5
+duration_sizing_verification_simulation_s=8.2
+simulated_packets=196166974
+total_internal_duration_s=46.6

@@ -1,0 +1,4 @@
+capacite_bps,loi_taille,profil_arrivee,lambda_limite_predit_pps,rho_limite_predit,pas_recherche_pps,franchissements_seuil,courbe_predite_croissante,franchit_avant_saturation,lambda_limite_theorique_pps,modele_sha256,horodatage
+150000,exponentielle,poisson,20.909,0.8921173333333333,0.001,1,True,True,20.937,d9a93a07829873f3bea9bd4550ca53fa1b257f7ab008b4785e8718c0d3722cd3,2026-12-10T16:11:23
+150000,constante,poisson,22.12,0.9437866666666667,0.001,1,True,True,22.117,d9a93a07829873f3bea9bd4550ca53fa1b257f7ab008b4785e8718c0d3722cd3,2026-12-10T16:11:24
+150000,bimodale,poisson,21.101,0.9003093333333333,0.001,1,True,True,21.127,d9a93a07829873f3bea9bd4550ca53fa1b257f7ab008b4785e8718c0d3722cd3,2026-12-10T16:11:24

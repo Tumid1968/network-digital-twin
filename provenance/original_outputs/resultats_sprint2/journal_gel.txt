@@ -1,0 +1,3 @@
+[2026-12-10T16:10:45] Manifeste figé : 229 configurations, sha256 b42489f69a7c255047df172de97cfe9b90bec30303c7410151afd0b56da5533c
+[2026-12-10T16:11:07] Modèle GELÉ : RL3-normalisee ; sha256 modele_selectionne.json = d9a93a07829873f3bea9bd4550ca53fa1b257f7ab008b4785e8718c0d3722cd3 ; fichiers de test présents au moment du gel : aucun
+[2026-12-10T16:11:24] Débits limites prédits enregistrés : exponentielle 20.909 paquets/s, constante 22.120 paquets/s, bimodale 21.101 paquets/s

@@ -1,0 +1,4 @@
+packet_size_distribution,predicted_arrival_rate_limit_pps,theoretical_arrival_rate_limit_pps,verification_step_pps,largest_rate_ci95_below_400,smallest_rate_ci95_above_400,undetermined_rates,measured_crossing_interval_pps,prediction_inside_measured_interval,classification_consistent_with_prediction,simulated_means_increasing
+exponential,20.909,20.937,0.2,20.709,21.108999999999998,20.909,]20.709 ; 21.109[,True,True,True
+constant,22.12,22.117,0.2,21.92,22.32,22.120,]21.920 ; 22.320[,True,True,True
+bimodal,21.101,21.127,0.2,20.901,21.301,21.101,]20.901 ; 21.301[,True,True,True

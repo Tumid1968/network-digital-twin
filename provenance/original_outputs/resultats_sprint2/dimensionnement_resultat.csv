@@ -1,0 +1,4 @@
+loi_taille,lambda_limite_predit_pps,lambda_limite_theorique_pps,pas_verification_pps,plus_grand_lambda_IC95_sous_400,plus_petit_lambda_IC95_au_dessus_400,lambdas_indetermines,intervalle_franchissement_mesure_pps,prediction_dans_intervalle_mesure,classement_coherent_avec_prediction,moyennes_simulees_croissantes
+exponentielle,20.909,20.937,0.2,20.709,21.108999999999998,20.909,]20.709 ; 21.109[,True,True,True
+constante,22.12,22.117,0.2,21.92,22.32,22.120,]21.920 ; 22.320[,True,True,True
+bimodale,21.101,21.127,0.2,20.901,21.301,21.101,]20.901 ; 21.301[,True,True,True

@@ -1,0 +1,5 @@
+python=3.13.5 (C:\Users\Lenovo\Documents\Network-Digital-Twin\.venv\Scripts\python.exe)
+numpy=2.5.5
+matplotlib=3.11.2
+platform=Windows-11-10.0.26300-SP0
+simulation_and_figures_duration_s=11.4

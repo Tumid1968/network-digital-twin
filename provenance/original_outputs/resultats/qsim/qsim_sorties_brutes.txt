@@ -1,0 +1,720 @@
+### 2026-12-10T15:49:39.812  Qsim.exe 10 p 100000 6400 p 1000000 10  (code retour 0)
+pack 104, drop 0, delay 14.223496 av delay 0.136764 svctime 6.828507
+arrival rate: 10.0000, arrival dis:p, Ccapacity: 100000, Psize:6400,Pdis:p,QLength:1000000, SimTime:10.0000
+
+Utilization: 0.7359
+Average Packet Delay: 0.135462
+# of packet in system: 1.419216
+Packet Drop Rate: 0.0000
+
+ 
+ Simulation Ends
+
+### 2026-12-10T15:49:40.913  Qsim.exe 10 p 100000 6400 p 1000000 10  (code retour 0)
+pack 123, drop 0, delay 17.294858 av delay 0.140609 svctime 6.523317
+arrival rate: 10.0000, arrival dis:p, Ccapacity: 100000, Psize:6400,Pdis:p,QLength:1000000, SimTime:10.0000
+
+Utilization: 0.6541
+Average Packet Delay: 0.140609
+# of packet in system: 1.714757
+Packet Drop Rate: 0.0000
+
+ 
+ Simulation Ends
+
+### 2026-12-10T15:49:42.013  Qsim.exe 10 p 100000 6400 p 1000000 10  (code retour 0)
+pack 103, drop 0, delay 17.401651 av delay 0.168948 svctime 7.501854
+arrival rate: 10.0000, arrival dis:p, Ccapacity: 100000, Psize:6400,Pdis:p,QLength:1000000, SimTime:10.0000
+
+Utilization: 0.7503
+Average Packet Delay: 0.174017
+# of packet in system: 1.765647
+Packet Drop Rate: 0.0000
+
+ 
+ Simulation Ends
+
+### 2026-12-10T15:49:43.114  Qsim.exe 10 p 100000 6400 p 1000000 10  (code retour 0)
+pack 95, drop 0, delay 9.986222 av delay 0.105118 svctime 6.272931
+arrival rate: 10.0000, arrival dis:p, Ccapacity: 100000, Psize:6400,Pdis:p,QLength:1000000, SimTime:10.0000
+
+Utilization: 0.6434
+Average Packet Delay: 0.106236
+# of packet in system: 1.030794
+Packet Drop Rate: 0.0000
+
+ 
+ Simulation Ends
+
+### 2026-12-10T15:49:44.214  Qsim.exe 10 p 100000 6400 p 1000000 10  (code retour 0)
+pack 87, drop 0, delay 12.227383 av delay 0.140545 svctime 5.522535
+arrival rate: 10.0000, arrival dis:p, Ccapacity: 100000, Psize:6400,Pdis:p,QLength:1000000, SimTime:10.0000
+
+Utilization: 0.5543
+Average Packet Delay: 0.138948
+# of packet in system: 1.212657
+Packet Drop Rate: 0.0000
+
+ 
+ Simulation Ends
+
+### 2026-12-10T15:49:45.315  Qsim.exe 10 p 100000 6400 p 1000000 100  (code retour 0)
+pack 1045, drop 0, delay 241.698777 av delay 0.231291 svctime 66.139511
+arrival rate: 10.0000, arrival dis:p, Ccapacity: 100000, Psize:6400,Pdis:p,QLength:1000000, SimTime:100.0000
+
+Utilization: 0.6617
+Average Packet Delay: 0.231070
+# of packet in system: 2.416546
+Packet Drop Rate: 0.0000
+
+ 
+ Simulation Ends
+
+### 2026-12-10T15:49:46.415  Qsim.exe 10 p 100000 6400 p 1000000 100  (code retour 0)
+pack 1024, drop 0, delay 188.972992 av delay 0.184544 svctime 65.520290
+arrival rate: 10.0000, arrival dis:p, Ccapacity: 100000, Psize:6400,Pdis:p,QLength:1000000, SimTime:100.0000
+
+Utilization: 0.6553
+Average Packet Delay: 0.184364
+# of packet in system: 1.889051
+Packet Drop Rate: 0.0000
+
+ 
+ Simulation Ends
+
+### 2026-12-10T15:49:47.515  Qsim.exe 10 p 100000 6400 p 1000000 100  (code retour 0)
+pack 956, drop 0, delay 154.649430 av delay 0.161767 svctime 60.002969
+arrival rate: 10.0000, arrival dis:p, Ccapacity: 100000, Psize:6400,Pdis:p,QLength:1000000, SimTime:100.0000
+
+Utilization: 0.6005
+Average Packet Delay: 0.161598
+# of packet in system: 1.545625
+Packet Drop Rate: 0.0000
+
+ 
+ Simulation Ends
+
+### 2026-12-10T15:49:48.616  Qsim.exe 10 p 100000 6400 p 1000000 100  (code retour 0)
+pack 989, drop 0, delay 131.851542 av delay 0.133318 svctime 60.523192
+arrival rate: 10.0000, arrival dis:p, Ccapacity: 100000, Psize:6400,Pdis:p,QLength:1000000, SimTime:100.0000
+
+Utilization: 0.6055
+Average Packet Delay: 0.133318
+# of packet in system: 1.317047
+Packet Drop Rate: 0.0000
+
+ 
+ Simulation Ends
+
+### 2026-12-10T15:49:49.716  Qsim.exe 10 p 100000 6400 p 1000000 100  (code retour 0)
+pack 964, drop 0, delay 176.664465 av delay 0.183262 svctime 62.888174
+arrival rate: 10.0000, arrival dis:p, Ccapacity: 100000, Psize:6400,Pdis:p,QLength:1000000, SimTime:100.0000
+
+Utilization: 0.6297
+Average Packet Delay: 0.183072
+# of packet in system: 1.765022
+Packet Drop Rate: 0.0000
+
+ 
+ Simulation Ends
+
+### 2026-12-10T15:49:50.817  Qsim.exe 10 p 100000 6400 p 1000000 1000  (code retour 0)
+pack 9969, drop 0, delay 1773.675971 av delay 0.177919 svctime 632.193963
+arrival rate: 10.0000, arrival dis:p, Ccapacity: 100000, Psize:6400,Pdis:p,QLength:1000000, SimTime:1000.0000
+
+Utilization: 0.6322
+Average Packet Delay: 0.177937
+# of packet in system: 1.773654
+Packet Drop Rate: 0.0000
+
+ 
+ Simulation Ends
+
+### 2026-12-10T15:49:51.918  Qsim.exe 10 p 100000 6400 p 1000000 1000  (code retour 0)
+pack 9864, drop 0, delay 1612.030594 av delay 0.163426 svctime 635.161646
+arrival rate: 10.0000, arrival dis:p, Ccapacity: 100000, Psize:6400,Pdis:p,QLength:1000000, SimTime:1000.0000
+
+Utilization: 0.6352
+Average Packet Delay: 0.163426
+# of packet in system: 1.611895
+Packet Drop Rate: 0.0000
+
+ 
+ Simulation Ends
+
+### 2026-12-10T15:49:53.019  Qsim.exe 10 p 100000 6400 p 1000000 1000  (code retour 0)
+pack 9909, drop 0, delay 1697.175852 av delay 0.171276 svctime 635.988457
+arrival rate: 10.0000, arrival dis:p, Ccapacity: 100000, Psize:6400,Pdis:p,QLength:1000000, SimTime:1000.0000
+
+Utilization: 0.6360
+Average Packet Delay: 0.171293
+# of packet in system: 1.696982
+Packet Drop Rate: 0.0000
+
+ 
+ Simulation Ends
+
+### 2026-12-10T15:49:54.119  Qsim.exe 10 p 100000 6400 p 1000000 1000  (code retour 0)
+pack 10096, drop 0, delay 1835.260559 av delay 0.181781 svctime 644.377836
+arrival rate: 10.0000, arrival dis:p, Ccapacity: 100000, Psize:6400,Pdis:p,QLength:1000000, SimTime:1000.0000
+
+Utilization: 0.6444
+Average Packet Delay: 0.181763
+# of packet in system: 1.835164
+Packet Drop Rate: 0.0000
+
+ 
+ Simulation Ends
+
+### 2026-12-10T15:49:55.219  Qsim.exe 10 p 100000 6400 p 1000000 1000  (code retour 0)
+pack 9962, drop 0, delay 1664.548547 av delay 0.167090 svctime 636.172167
+arrival rate: 10.0000, arrival dis:p, Ccapacity: 100000, Psize:6400,Pdis:p,QLength:1000000, SimTime:1000.0000
+
+Utilization: 0.6363
+Average Packet Delay: 0.167123
+# of packet in system: 1.664696
+Packet Drop Rate: 0.0000
+
+ 
+ Simulation Ends
+
+### 2026-12-10T15:49:56.320  Qsim.exe 10 p 100000 6400 p 1000000 10000  (code retour 0)
+pack 99910, drop 0, delay 17476.385791 av delay 0.174921 svctime 6399.328887
+arrival rate: 10.0000, arrival dis:p, Ccapacity: 100000, Psize:6400,Pdis:p,QLength:1000000, SimTime:10000.0000
+
+Utilization: 0.6399
+Average Packet Delay: 0.174927
+# of packet in system: 1.747655
+Packet Drop Rate: 0.0000
+
+ 
+ Simulation Ends
+
+### 2026-12-10T15:49:57.499  Qsim.exe 10 p 100000 6400 p 1000000 10000  (code retour 0)
+pack 100297, drop 0, delay 17620.945025 av delay 0.175688 svctime 6427.686627
+arrival rate: 10.0000, arrival dis:p, Ccapacity: 100000, Psize:6400,Pdis:p,QLength:1000000, SimTime:10000.0000
+
+Utilization: 0.6428
+Average Packet Delay: 0.175693
+# of packet in system: 1.762103
+Packet Drop Rate: 0.0000
+
+ 
+ Simulation Ends
+
+### 2026-12-10T15:49:58.659  Qsim.exe 10 p 100000 6400 p 1000000 10000  (code retour 0)
+pack 99596, drop 0, delay 17363.370803 av delay 0.174338 svctime 6374.663172
+arrival rate: 10.0000, arrival dis:p, Ccapacity: 100000, Psize:6400,Pdis:p,QLength:1000000, SimTime:10000.0000
+
+Utilization: 0.6375
+Average Packet Delay: 0.174336
+# of packet in system: 1.736342
+Packet Drop Rate: 0.0000
+
+ 
+ Simulation Ends
+
+### 2026-12-10T15:49:59.817  Qsim.exe 10 p 100000 6400 p 1000000 10000  (code retour 0)
+pack 99946, drop 0, delay 17089.817614 av delay 0.170991 svctime 6388.407494
+arrival rate: 10.0000, arrival dis:p, Ccapacity: 100000, Psize:6400,Pdis:p,QLength:1000000, SimTime:10000.0000
+
+Utilization: 0.6388
+Average Packet Delay: 0.170994
+# of packet in system: 1.708984
+Packet Drop Rate: 0.0000
+
+ 
+ Simulation Ends
+
+### 2026-12-10T15:50:00.974  Qsim.exe 10 p 100000 6400 p 1000000 10000  (code retour 0)
+pack 100428, drop 0, delay 18184.798477 av delay 0.181073 svctime 6428.121308
+arrival rate: 10.0000, arrival dis:p, Ccapacity: 100000, Psize:6400,Pdis:p,QLength:1000000, SimTime:10000.0000
+
+Utilization: 0.6428
+Average Packet Delay: 0.181075
+# of packet in system: 1.818487
+Packet Drop Rate: 0.0000
+
+ 
+ Simulation Ends
+
+### 2026-12-10T15:50:02.129  Qsim.exe 1 p 100000 6400 p 1000000 10000  (code retour 0)
+pack 9842, drop 0, delay 659.739813 av delay 0.067033 svctime 630.942375
+arrival rate: 1.0000, arrival dis:p, Ccapacity: 100000, Psize:6400,Pdis:p,QLength:1000000, SimTime:10000.0000
+
+Utilization: 0.0631
+Average Packet Delay: 0.067026
+# of packet in system: 0.065933
+Packet Drop Rate: 0.0000
+
+ 
+ Simulation Ends
+
+### 2026-12-10T15:50:03.229  Qsim.exe 1 p 100000 6400 p 1000000 10000  (code retour 0)
+pack 10078, drop 0, delay 697.317683 av delay 0.069192 svctime 643.551565
+arrival rate: 1.0000, arrival dis:p, Ccapacity: 100000, Psize:6400,Pdis:p,QLength:1000000, SimTime:10000.0000
+
+Utilization: 0.0644
+Average Packet Delay: 0.069185
+# of packet in system: 0.069707
+Packet Drop Rate: 0.0000
+
+ 
+ Simulation Ends
+
+### 2026-12-10T15:50:04.330  Qsim.exe 1 p 100000 6400 p 1000000 10000  (code retour 0)
+pack 10065, drop 0, delay 685.509711 av delay 0.068108 svctime 647.093670
+arrival rate: 1.0000, arrival dis:p, Ccapacity: 100000, Psize:6400,Pdis:p,QLength:1000000, SimTime:10000.0000
+
+Utilization: 0.0647
+Average Packet Delay: 0.068102
+# of packet in system: 0.068517
+Packet Drop Rate: 0.0000
+
+ 
+ Simulation Ends
+
+### 2026-12-10T15:50:05.431  Qsim.exe 1 p 100000 6400 p 1000000 10000  (code retour 0)
+pack 10002, drop 0, delay 684.647762 av delay 0.068451 svctime 634.390978
+arrival rate: 1.0000, arrival dis:p, Ccapacity: 100000, Psize:6400,Pdis:p,QLength:1000000, SimTime:10000.0000
+
+Utilization: 0.0634
+Average Packet Delay: 0.068444
+# of packet in system: 0.068453
+Packet Drop Rate: 0.0000
+
+ 
+ Simulation Ends
+
+### 2026-12-10T15:50:06.531  Qsim.exe 1 p 100000 6400 p 1000000 10000  (code retour 0)
+pack 9944, drop 0, delay 681.350892 av delay 0.068519 svctime 637.313044
+arrival rate: 1.0000, arrival dis:p, Ccapacity: 100000, Psize:6400,Pdis:p,QLength:1000000, SimTime:10000.0000
+
+Utilization: 0.0637
+Average Packet Delay: 0.068512
+# of packet in system: 0.068159
+Packet Drop Rate: 0.0000
+
+ 
+ Simulation Ends
+
+### 2026-12-10T15:50:07.632  Qsim.exe 4 p 100000 6400 p 1000000 10000  (code retour 0)
+pack 40032, drop 0, delay 3423.734090 av delay 0.085525 svctime 2560.186896
+arrival rate: 4.0000, arrival dis:p, Ccapacity: 100000, Psize:6400,Pdis:p,QLength:1000000, SimTime:10000.0000
+
+Utilization: 0.2560
+Average Packet Delay: 0.085523
+# of packet in system: 0.342365
+Packet Drop Rate: 0.0000
+
+ 
+ Simulation Ends
+
+### 2026-12-10T15:50:08.733  Qsim.exe 4 p 100000 6400 p 1000000 10000  (code retour 0)
+pack 40202, drop 0, delay 3449.920947 av delay 0.085815 svctime 2561.828927
+arrival rate: 4.0000, arrival dis:p, Ccapacity: 100000, Psize:6400,Pdis:p,QLength:1000000, SimTime:10000.0000
+
+Utilization: 0.2562
+Average Packet Delay: 0.085813
+# of packet in system: 0.344949
+Packet Drop Rate: 0.0000
+
+ 
+ Simulation Ends
+
+### 2026-12-10T15:50:09.833  Qsim.exe 4 p 100000 6400 p 1000000 10000  (code retour 0)
+pack 40102, drop 0, delay 3427.466356 av delay 0.085469 svctime 2550.378726
+arrival rate: 4.0000, arrival dis:p, Ccapacity: 100000, Psize:6400,Pdis:p,QLength:1000000, SimTime:10000.0000
+
+Utilization: 0.2550
+Average Packet Delay: 0.085467
+# of packet in system: 0.342739
+Packet Drop Rate: 0.0000
+
+ 
+ Simulation Ends
+
+### 2026-12-10T15:50:10.934  Qsim.exe 4 p 100000 6400 p 1000000 10000  (code retour 0)
+pack 39885, drop 0, delay 3460.157350 av delay 0.086753 svctime 2552.347886
+arrival rate: 4.0000, arrival dis:p, Ccapacity: 100000, Psize:6400,Pdis:p,QLength:1000000, SimTime:10000.0000
+
+Utilization: 0.2552
+Average Packet Delay: 0.086753
+# of packet in system: 0.345989
+Packet Drop Rate: 0.0000
+
+ 
+ Simulation Ends
+
+### 2026-12-10T15:50:12.034  Qsim.exe 4 p 100000 6400 p 1000000 10000  (code retour 0)
+pack 40082, drop 0, delay 3450.746281 av delay 0.086092 svctime 2558.167332
+arrival rate: 4.0000, arrival dis:p, Ccapacity: 100000, Psize:6400,Pdis:p,QLength:1000000, SimTime:10000.0000
+
+Utilization: 0.2558
+Average Packet Delay: 0.086090
+# of packet in system: 0.345059
+Packet Drop Rate: 0.0000
+
+ 
+ Simulation Ends
+
+### 2026-12-10T15:50:13.135  Qsim.exe 7 p 100000 6400 p 1000000 10000  (code retour 0)
+pack 70022, drop 0, delay 8072.538144 av delay 0.115286 svctime 4491.198743
+arrival rate: 7.0000, arrival dis:p, Ccapacity: 100000, Psize:6400,Pdis:p,QLength:1000000, SimTime:10000.0000
+
+Utilization: 0.4491
+Average Packet Delay: 0.115286
+# of packet in system: 0.807235
+Packet Drop Rate: 0.0000
+
+ 
+ Simulation Ends
+
+### 2026-12-10T15:50:14.235  Qsim.exe 7 p 100000 6400 p 1000000 10000  (code retour 0)
+pack 70135, drop 0, delay 8144.373202 av delay 0.116124 svctime 4503.613724
+arrival rate: 7.0000, arrival dis:p, Ccapacity: 100000, Psize:6400,Pdis:p,QLength:1000000, SimTime:10000.0000
+
+Utilization: 0.4504
+Average Packet Delay: 0.116123
+# of packet in system: 0.814430
+Packet Drop Rate: 0.0000
+
+ 
+ Simulation Ends
+
+### 2026-12-10T15:50:15.335  Qsim.exe 7 p 100000 6400 p 1000000 10000  (code retour 0)
+pack 69993, drop 0, delay 8290.632316 av delay 0.118449 svctime 4471.771325
+arrival rate: 7.0000, arrival dis:p, Ccapacity: 100000, Psize:6400,Pdis:p,QLength:1000000, SimTime:10000.0000
+
+Utilization: 0.4472
+Average Packet Delay: 0.118449
+# of packet in system: 0.829043
+Packet Drop Rate: 0.0000
+
+ 
+ Simulation Ends
+
+### 2026-12-10T15:50:16.436  Qsim.exe 7 p 100000 6400 p 1000000 10000  (code retour 0)
+pack 70241, drop 0, delay 8065.598162 av delay 0.114827 svctime 4498.166553
+arrival rate: 7.0000, arrival dis:p, Ccapacity: 100000, Psize:6400,Pdis:p,QLength:1000000, SimTime:10000.0000
+
+Utilization: 0.4498
+Average Packet Delay: 0.114827
+# of packet in system: 0.806528
+Packet Drop Rate: 0.0000
+
+ 
+ Simulation Ends
+
+### 2026-12-10T15:50:17.537  Qsim.exe 7 p 100000 6400 p 1000000 10000  (code retour 0)
+pack 69555, drop 0, delay 8152.581921 av delay 0.117211 svctime 4447.751830
+arrival rate: 7.0000, arrival dis:p, Ccapacity: 100000, Psize:6400,Pdis:p,QLength:1000000, SimTime:10000.0000
+
+Utilization: 0.4448
+Average Packet Delay: 0.117211
+# of packet in system: 0.815239
+Packet Drop Rate: 0.0000
+
+ 
+ Simulation Ends
+
+### 2026-12-10T15:50:18.637  Qsim.exe 10 p 100000 6400 p 1000000 10000  (code retour 0)
+pack 99768, drop 0, delay 18056.989940 av delay 0.180990 svctime 6414.436612
+arrival rate: 10.0000, arrival dis:p, Ccapacity: 100000, Psize:6400,Pdis:p,QLength:1000000, SimTime:10000.0000
+
+Utilization: 0.6414
+Average Packet Delay: 0.180993
+# of packet in system: 1.805702
+Packet Drop Rate: 0.0000
+
+ 
+ Simulation Ends
+
+### 2026-12-10T15:50:19.829  Qsim.exe 10 p 100000 6400 p 1000000 10000  (code retour 0)
+pack 100277, drop 0, delay 17856.739045 av delay 0.178074 svctime 6423.662763
+arrival rate: 10.0000, arrival dis:p, Ccapacity: 100000, Psize:6400,Pdis:p,QLength:1000000, SimTime:10000.0000
+
+Utilization: 0.6424
+Average Packet Delay: 0.178074
+# of packet in system: 1.785638
+Packet Drop Rate: 0.0000
+
+ 
+ Simulation Ends
+
+### 2026-12-10T15:50:21.319  Qsim.exe 10 p 100000 6400 p 1000000 10000  (code retour 0)
+pack 100090, drop 0, delay 17858.196845 av delay 0.178421 svctime 6410.657921
+arrival rate: 10.0000, arrival dis:p, Ccapacity: 100000, Psize:6400,Pdis:p,QLength:1000000, SimTime:10000.0000
+
+Utilization: 0.6411
+Average Packet Delay: 0.178420
+# of packet in system: 1.785814
+Packet Drop Rate: 0.0000
+
+ 
+ Simulation Ends
+
+### 2026-12-10T15:50:22.880  Qsim.exe 10 p 100000 6400 p 1000000 10000  (code retour 0)
+pack 100274, drop 0, delay 18261.009591 av delay 0.182111 svctime 6403.319100
+arrival rate: 10.0000, arrival dis:p, Ccapacity: 100000, Psize:6400,Pdis:p,QLength:1000000, SimTime:10000.0000
+
+Utilization: 0.6403
+Average Packet Delay: 0.182111
+# of packet in system: 1.826075
+Packet Drop Rate: 0.0000
+
+ 
+ Simulation Ends
+
+### 2026-12-10T15:50:24.045  Qsim.exe 10 p 100000 6400 p 1000000 10000  (code retour 0)
+pack 100191, drop 0, delay 17879.913711 av delay 0.178458 svctime 6418.111770
+arrival rate: 10.0000, arrival dis:p, Ccapacity: 100000, Psize:6400,Pdis:p,QLength:1000000, SimTime:10000.0000
+
+Utilization: 0.6418
+Average Packet Delay: 0.178457
+# of packet in system: 1.787980
+Packet Drop Rate: 0.0000
+
+ 
+ Simulation Ends
+
+### 2026-12-10T15:50:25.394  Qsim.exe 13 p 100000 6400 p 1000000 10000  (code retour 0)
+pack 130143, drop 0, delay 48693.249672 av delay 0.374152 svctime 8322.650798
+arrival rate: 13.0000, arrival dis:p, Ccapacity: 100000, Psize:6400,Pdis:p,QLength:1000000, SimTime:10000.0000
+
+Utilization: 0.8323
+Average Packet Delay: 0.374152
+# of packet in system: 4.869320
+Packet Drop Rate: 0.0000
+
+ 
+ Simulation Ends
+
+### 2026-12-10T15:50:27.286  Qsim.exe 13 p 100000 6400 p 1000000 10000  (code retour 0)
+pack 129543, drop 0, delay 48707.399460 av delay 0.375994 svctime 8290.286090
+arrival rate: 13.0000, arrival dis:p, Ccapacity: 100000, Psize:6400,Pdis:p,QLength:1000000, SimTime:10000.0000
+
+Utilization: 0.8290
+Average Packet Delay: 0.376058
+# of packet in system: 4.872440
+Packet Drop Rate: 0.0000
+
+ 
+ Simulation Ends
+
+### 2026-12-10T15:50:29.211  Qsim.exe 13 p 100000 6400 p 1000000 10000  (code retour 0)
+pack 129478, drop 0, delay 47753.013256 av delay 0.368812 svctime 8281.803350
+arrival rate: 13.0000, arrival dis:p, Ccapacity: 100000, Psize:6400,Pdis:p,QLength:1000000, SimTime:10000.0000
+
+Utilization: 0.8282
+Average Packet Delay: 0.368817
+# of packet in system: 4.775320
+Packet Drop Rate: 0.0000
+
+ 
+ Simulation Ends
+
+### 2026-12-10T15:50:30.764  Qsim.exe 13 p 100000 6400 p 1000000 10000  (code retour 0)
+pack 130677, drop 0, delay 49779.350242 av delay 0.380934 svctime 8330.270276
+arrival rate: 13.0000, arrival dis:p, Ccapacity: 100000, Psize:6400,Pdis:p,QLength:1000000, SimTime:10000.0000
+
+Utilization: 0.8330
+Average Packet Delay: 0.380934
+# of packet in system: 4.977907
+Packet Drop Rate: 0.0000
+
+ 
+ Simulation Ends
+
+### 2026-12-10T15:50:32.723  Qsim.exe 13 p 100000 6400 p 1000000 10000  (code retour 0)
+pack 130311, drop 0, delay 50416.280092 av delay 0.386892 svctime 8337.874431
+arrival rate: 13.0000, arrival dis:p, Ccapacity: 100000, Psize:6400,Pdis:p,QLength:1000000, SimTime:10000.0000
+
+Utilization: 0.8338
+Average Packet Delay: 0.386892
+# of packet in system: 5.041611
+Packet Drop Rate: 0.0000
+
+ 
+ Simulation Ends
+
+### 2026-12-10T15:50:34.337  Qsim.exe 14 p 100000 6400 p 1000000 10000  (code retour 0)
+pack 139953, drop 0, delay 82921.431148 av delay 0.592495 svctime 8948.187820
+arrival rate: 14.0000, arrival dis:p, Ccapacity: 100000, Psize:6400,Pdis:p,QLength:1000000, SimTime:10000.0000
+
+Utilization: 0.8948
+Average Packet Delay: 0.592499
+# of packet in system: 8.292151
+Packet Drop Rate: 0.0000
+
+ 
+ Simulation Ends
+
+### 2026-12-10T15:50:36.369  Qsim.exe 14 p 100000 6400 p 1000000 10000  (code retour 0)
+pack 139685, drop 0, delay 81272.232816 av delay 0.581825 svctime 8877.476313
+arrival rate: 14.0000, arrival dis:p, Ccapacity: 100000, Psize:6400,Pdis:p,QLength:1000000, SimTime:10000.0000
+
+Utilization: 0.8878
+Average Packet Delay: 0.581829
+# of packet in system: 8.127218
+Packet Drop Rate: 0.0000
+
+ 
+ Simulation Ends
+
+### 2026-12-10T15:50:38.764  Qsim.exe 14 p 100000 6400 p 1000000 10000  (code retour 0)
+pack 140423, drop 0, delay 88997.822623 av delay 0.633784 svctime 8915.259061
+arrival rate: 14.0000, arrival dis:p, Ccapacity: 100000, Psize:6400,Pdis:p,QLength:1000000, SimTime:10000.0000
+
+Utilization: 0.8915
+Average Packet Delay: 0.633852
+# of packet in system: 8.900834
+Packet Drop Rate: 0.0000
+
+ 
+ Simulation Ends
+
+### 2026-12-10T15:50:41.202  Qsim.exe 14 p 100000 6400 p 1000000 10000  (code retour 0)
+pack 140090, drop 0, delay 81044.923828 av delay 0.578520 svctime 8967.408468
+arrival rate: 14.0000, arrival dis:p, Ccapacity: 100000, Psize:6400,Pdis:p,QLength:1000000, SimTime:10000.0000
+
+Utilization: 0.8967
+Average Packet Delay: 0.578570
+# of packet in system: 8.104698
+Packet Drop Rate: 0.0000
+
+ 
+ Simulation Ends
+
+### 2026-12-10T15:50:43.244  Qsim.exe 14 p 100000 6400 p 1000000 10000  (code retour 0)
+pack 140015, drop 0, delay 88761.774884 av delay 0.633945 svctime 8952.072921
+arrival rate: 14.0000, arrival dis:p, Ccapacity: 100000, Psize:6400,Pdis:p,QLength:1000000, SimTime:10000.0000
+
+Utilization: 0.8952
+Average Packet Delay: 0.633958
+# of packet in system: 8.876198
+Packet Drop Rate: 0.0000
+
+ 
+ Simulation Ends
+
+### 2026-12-10T15:50:45.214  Qsim.exe 15 p 100000 6400 p 1000000 10000  (code retour 0)
+pack 150306, drop 0, delay 399333.923207 av delay 2.656806 svctime 9629.548179
+arrival rate: 15.0000, arrival dis:p, Ccapacity: 100000, Psize:6400,Pdis:p,QLength:1000000, SimTime:10000.0000
+
+Utilization: 0.9630
+Average Packet Delay: 2.657266
+# of packet in system: 39.935098
+Packet Drop Rate: 0.0000
+
+ 
+ Simulation Ends
+
+### 2026-12-10T15:50:47.216  Qsim.exe 15 p 100000 6400 p 1000000 10000  (code retour 0)
+pack 149812, drop 0, delay 241563.928558 av delay 1.612447 svctime 9609.299247
+arrival rate: 15.0000, arrival dis:p, Ccapacity: 100000, Psize:6400,Pdis:p,QLength:1000000, SimTime:10000.0000
+
+Utilization: 0.9609
+Average Packet Delay: 1.612576
+# of packet in system: 24.156647
+Packet Drop Rate: 0.0000
+
+ 
+ Simulation Ends
+
+### 2026-12-10T15:50:49.692  Qsim.exe 15 p 100000 6400 p 1000000 10000  (code retour 0)
+pack 150170, drop 0, delay 206253.550986 av delay 1.373467 svctime 9615.089170
+arrival rate: 15.0000, arrival dis:p, Ccapacity: 100000, Psize:6400,Pdis:p,QLength:1000000, SimTime:10000.0000
+
+Utilization: 0.9615
+Average Packet Delay: 1.373568
+# of packet in system: 20.625565
+Packet Drop Rate: 0.0000
+
+ 
+ Simulation Ends
+
+### 2026-12-10T15:50:51.943  Qsim.exe 15 p 100000 6400 p 1000000 10000  (code retour 0)
+pack 149408, drop 0, delay 213016.975203 av delay 1.425740 svctime 9557.705193
+arrival rate: 15.0000, arrival dis:p, Ccapacity: 100000, Psize:6400,Pdis:p,QLength:1000000, SimTime:10000.0000
+
+Utilization: 0.9558
+Average Packet Delay: 1.425778
+# of packet in system: 21.301735
+Packet Drop Rate: 0.0000
+
+ 
+ Simulation Ends
+
+### 2026-12-10T15:50:54.296  Qsim.exe 15 p 100000 6400 p 1000000 10000  (code retour 0)
+pack 150417, drop 0, delay 211655.588816 av delay 1.407125 svctime 9604.919353
+arrival rate: 15.0000, arrival dis:p, Ccapacity: 100000, Psize:6400,Pdis:p,QLength:1000000, SimTime:10000.0000
+
+Utilization: 0.9605
+Average Packet Delay: 1.407116
+# of packet in system: 21.165554
+Packet Drop Rate: 0.0000
+
+ 
+ Simulation Ends
+
+### 2026-12-10T15:50:56.773  Qsim.exe 10 p 100000 6400 c 1000000 10000  (code retour 0)
+pack 99773, drop 0, delay 12017.262050 av delay 0.120446 svctime 6385.536000
+arrival rate: 10.0000, arrival dis:p, Ccapacity: 100000, Psize:6400,Pdis:c,QLength:1000000, SimTime:10000.0000
+
+Utilization: 0.6386
+Average Packet Delay: 0.120445
+# of packet in system: 1.201683
+Packet Drop Rate: 0.0000
+
+ 
+ Simulation Ends
+
+### 2026-12-10T15:50:58.928  Qsim.exe 10 p 100000 6400 c 1000000 10000  (code retour 0)
+pack 100104, drop 0, delay 12047.505349 av delay 0.120350 svctime 6406.528000
+arrival rate: 10.0000, arrival dis:p, Ccapacity: 100000, Psize:6400,Pdis:c,QLength:1000000, SimTime:10000.0000
+
+Utilization: 0.6407
+Average Packet Delay: 0.120352
+# of packet in system: 1.204751
+Packet Drop Rate: 0.0000
+
+ 
+ Simulation Ends
+
+### 2026-12-10T15:51:00.203  Qsim.exe 10 p 100000 6400 c 1000000 10000  (code retour 0)
+pack 100115, drop 0, delay 11986.144824 av delay 0.119724 svctime 6407.296000
+arrival rate: 10.0000, arrival dis:p, Ccapacity: 100000, Psize:6400,Pdis:c,QLength:1000000, SimTime:10000.0000
+
+Utilization: 0.6407
+Average Packet Delay: 0.119725
+# of packet in system: 1.198638
+Packet Drop Rate: 0.0000
+
+ 
+ Simulation Ends
+
+### 2026-12-10T15:51:01.365  Qsim.exe 10 p 100000 6400 c 1000000 10000  (code retour 0)
+pack 100280, drop 0, delay 12100.047660 av delay 0.120663 svctime 6417.920000
+arrival rate: 10.0000, arrival dis:p, Ccapacity: 100000, Psize:6400,Pdis:c,QLength:1000000, SimTime:10000.0000
+
+Utilization: 0.6418
+Average Packet Delay: 0.120663
+# of packet in system: 1.209995
+Packet Drop Rate: 0.0000
+
+ 
+ Simulation Ends
+
+### 2026-12-10T15:51:02.527  Qsim.exe 10 p 100000 6400 c 1000000 10000  (code retour 0)
+pack 99909, drop 0, delay 12046.578331 av delay 0.120576 svctime 6394.112000
+arrival rate: 10.0000, arrival dis:p, Ccapacity: 100000, Psize:6400,Pdis:c,QLength:1000000, SimTime:10000.0000
+
+Utilization: 0.6394
+Average Packet Delay: 0.120577
+# of packet in system: 1.204646
+Packet Drop Rate: 0.0000
+
+ 
+ Simulation Ends
+

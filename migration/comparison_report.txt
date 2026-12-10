@@ -1,0 +1,34 @@
+Before/after comparison of the language migration
+original records: provenance/original_outputs/ (byte-identical copies of the pre-migration outputs)
+
+resultats/experience_A_brut.csv  ->  results_sprint1/experiment_A_raw.csv: 40 rows, 960 cells compared : IDENTICAL
+resultats/experience_A_synthese.csv  ->  results_sprint1/experiment_A_summary.csv: 5 rows, 70 cells compared : IDENTICAL
+resultats/experience_B_brut.csv  ->  results_sprint1/experiment_B_raw.csv: 130 rows, 3120 cells compared : IDENTICAL
+resultats/experience_B_synthese.csv  ->  results_sprint1/experiment_B_summary.csv: 13 rows, 260 cells compared : IDENTICAL
+resultats/seuil_400ms.csv  ->  results_sprint1/threshold_400ms.csv: 5 rows, 15 cells compared (excluded: comment) : IDENTICAL
+    excluded column comment: free-text comment, rewritten in English (numbers checked by hand)
+resultats/diagnostic_lambda10_100graines.csv  ->  results_sprint1/dispersion_diagnostic_lambda10_100seeds.csv: 100 rows, 500 cells compared : IDENTICAL
+resultats/qsim/qsim_brut.csv  ->  results_sprint1/qsim/qsim_raw.csv: 60 rows, 900 cells compared : IDENTICAL
+resultats/qsim/qsim_synthese.csv  ->  results_sprint1/qsim/qsim_summary.csv: 12 rows, 216 cells compared : IDENTICAL
+resultats_sprint2/manifeste_configurations.csv  ->  results_sprint2/configuration_manifest.csv: 229 rows, 3435 cells compared : IDENTICAL
+resultats_sprint2/manifeste_verification_dimensionnement.csv  ->  results_sprint2/sizing_verification_manifest.csv: 21 rows, 315 cells compared : IDENTICAL
+resultats_sprint2/brut_entrainement_validation.csv  ->  results_sprint2/raw_train_validation.csv: 900 rows, 27000 cells compared : IDENTICAL
+resultats_sprint2/brut_tests.csv  ->  results_sprint2/raw_tests.csv: 490 rows, 14700 cells compared : IDENTICAL
+resultats_sprint2/brut_verification_dimensionnement.csv  ->  results_sprint2/raw_sizing_verification.csv: 210 rows, 6300 cells compared : IDENTICAL
+resultats_sprint2/synthese_entrainement_validation.csv  ->  results_sprint2/summary_train_validation.csv: 180 rows, 4860 cells compared : IDENTICAL
+resultats_sprint2/synthese_tests.csv  ->  results_sprint2/summary_tests.csv: 49 rows, 1323 cells compared : IDENTICAL
+resultats_sprint2/synthese_verification_dimensionnement.csv  ->  results_sprint2/summary_sizing_verification.csv: 21 rows, 567 cells compared : IDENTICAL
+resultats_sprint2/selection_modeles.csv  ->  results_sprint2/model_selection.csv: 12 rows, 72 cells compared : IDENTICAL
+resultats_sprint2/predictions_tests.csv  ->  results_sprint2/test_predictions.csv: 45 rows, 1035 cells compared : IDENTICAL
+resultats_sprint2/predictions_validation.csv  ->  results_sprint2/validation_predictions.csv: 84 rows, 1932 cells compared : IDENTICAL
+resultats_sprint2/metriques.csv  ->  results_sprint2/metrics.csv: 36 rows, 468 cells compared : IDENTICAL
+resultats_sprint2/test_B_apparie.csv  ->  results_sprint2/test_B_paired.csv: 18 rows, 306 cells compared : IDENTICAL
+resultats_sprint2/sensibilite.csv  ->  results_sprint2/sensitivity.csv: 4 rows, 72 cells compared : IDENTICAL
+resultats_sprint2/dimensionnement_prediction.csv  ->  results_sprint2/sizing_prediction.csv: 3 rows, 30 cells compared (excluded: model_sha256, timestamp) : IDENTICAL
+    excluded column model_sha256: hash of the regenerated English model JSON (different keys, same coefficients)
+    excluded column timestamp: time of the regeneration run, not historical
+resultats_sprint2/dimensionnement_resultat.csv  ->  results_sprint2/sizing_result.csv: 3 rows, 33 cells compared : IDENTICAL
+resultats_sprint2/modele_selectionne.json  ->  results_sprint2/selected_model.json: IDENTICAL values (coefficients equal bit for bit)
+resultats_sprint2/modele_naif.json  ->  results_sprint2/naive_model.json: IDENTICAL values (coefficients equal bit for bit)
+
+RESULT: every compared value is identical.

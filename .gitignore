@@ -1,0 +1,28 @@
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+
+# Node packages used only to rebuild the report and slides (install them outside the repository)
+node_modules/
+
+# Temporary and editor files
+*.tmp
+~$*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Credentials (none are used by this project)
+.env
+*.pem
+*.key
+
+# Instructor's course documents: not ours to redistribute (see README, section 13)
+references/
+
+# Third-party executables (QSim is distributed with the course, not with this repository)
+*.exe
+*.dll
+results_sprint1/qsim/work/

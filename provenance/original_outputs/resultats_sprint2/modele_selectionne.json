@@ -1,0 +1,47 @@
+{
+ "famille": "regression_lineaire",
+ "variante": "RL3-normalisee",
+ "cible": "normalisee",
+ "bases": [
+  "1",
+  "x",
+  "cs2*x",
+  "x^2",
+  "cs2*x^2"
+ ],
+ "coefficients": [
+  1.0059568196269792,
+  0.4947106250798378,
+  0.4955230681205379,
+  0.00020636062698436985,
+  0.0024099929421037003
+ ],
+ "variables_utilisees": [
+  "rho",
+  "cs2",
+  "temps_service_moy_s"
+ ],
+ "entraine_sur": "partition entrainement uniquement (moyennes par configuration, même poids)",
+ "selectionne_sur": "MAE de validation = 5.590 ms",
+ "domaine_entrainement": {
+  "rho_min": 0.09999999999999999,
+  "rho_max": 0.9500000000000001,
+  "capacites_bps": [
+   64000.0,
+   100000.0,
+   200000.0,
+   300000.0
+  ],
+  "cs2": [
+   0.0,
+   0.8312500000000003,
+   1.0
+  ],
+  "taille_rafale": [
+   1
+  ],
+  "taille_moy_bits": [
+   6400.0
+  ]
+ }
+}

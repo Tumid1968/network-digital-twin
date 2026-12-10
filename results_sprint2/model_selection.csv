@@ -1,0 +1,13 @@
+family,variant,target,train_MAE_ms,validation_MAE_ms,selected
+naive,train_mean,ms,264.8496017354627,225.94458882809388,False
+analytic,"M/G/1 Pollaczek-Khinchine (M/M/1 if cs2=1, M/D/1 if cs2=0)",ms,7.462872002819782,4.174344236209906,False
+linear_regression,LR1-normalized,normalized,68.91235183070067,56.75106213598216,False
+linear_regression,LR2-normalized,normalized,7.8764293617363705,7.104184147545401,False
+linear_regression,LR3-normalized,normalized,6.373428126753628,5.589690995146547,True
+linear_regression,LR2-ms,ms,161.66496015787487,144.7241663567761,False
+knn,kNN1-normalized,normalized,4.11775167917879,66.0543374099914,False
+knn,kNN1-ms,ms,0.0,46.39278466982573,False
+knn,kNN3-normalized,normalized,5.694464045703019,41.58065756422021,False
+knn,kNN3-ms,ms,67.55605510752349,63.0970790146972,False
+knn,kNN5-normalized,normalized,26.845137997414096,29.137278645795874,False
+knn,kNN5-ms,ms,128.0055539921859,120.47211497790542,False

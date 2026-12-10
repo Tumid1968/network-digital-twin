@@ -1,0 +1,4 @@
+capacity_bps,packet_size_distribution,arrival_process,predicted_arrival_rate_limit_pps,predicted_rho_limit,search_step_pps,threshold_crossings,predicted_curve_increasing,crosses_before_saturation,theoretical_arrival_rate_limit_pps,model_sha256,timestamp
+150000,exponential,poisson,20.909,0.8921173333333333,0.001,1,True,True,20.937,4368b0e75ea4c953b4cdf147c13ae2c55f84226a4dd7bec5d52a23d503aac32e,2026-12-10T16:39:49
+150000,constant,poisson,22.12,0.9437866666666667,0.001,1,True,True,22.117,4368b0e75ea4c953b4cdf147c13ae2c55f84226a4dd7bec5d52a23d503aac32e,2026-12-10T16:39:49
+150000,bimodal,poisson,21.101,0.9003093333333333,0.001,1,True,True,21.127,4368b0e75ea4c953b4cdf147c13ae2c55f84226a4dd7bec5d52a23d503aac32e,2026-12-10T16:39:49

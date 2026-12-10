@@ -1,0 +1,6 @@
+result,source,value,comment
+1. Theoretical M/M/1 threshold (W = 400 ms),theory,13.125,lambda* = mu - 1/0.4 ; W < 400 ms iff lambda < lambda*
+2. Largest main-grid lambda with simulated mean delay < 400 ms,Python simulation,13.0,first grid lambda above: 14.0
+3a. Largest lambda (all series) whose 95% CI lies entirely below 400 ms,Python simulation,13.0,Student 95% CI on replication means
+3b. Smallest lambda (all series) whose 95% CI lies entirely above 400 ms,Python simulation,13.25,Student 95% CI on replication means
+3c. Lambdas whose 95% CI contains 400 ms (uncertainty zone),Python simulation,13.125,the experimental threshold cannot be separated from these points

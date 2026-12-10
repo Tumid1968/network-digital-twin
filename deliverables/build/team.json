@@ -1,0 +1,11 @@
+{
+  "_comment": "Single source for the group members, the presentation order and the repository status. Read by build_report.js, build_slides.js and check_claims.py. Names exactly as supplied by the group.",
+  "members": [
+    {"name": "Zoubir", "slides": [1, 2]},
+    {"name": "Salmen", "slides": [3, 4]},
+    {"name": "Camille", "slides": [5, 6]},
+    {"name": "Jad Messoudi", "slides": [7, 8]}
+  ],
+  "group_size_approval": "Four-person group approved by the instructor",
+  "repository": {"host": "GitHub", "proposed_name": "network-digital-twin", "url": "https://github.com/Tumid1968/network-digital-twin"}
+}

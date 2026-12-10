@@ -1,0 +1,14 @@
+# Byte-exact records. verify_sprint2.py checks SHA-256 hashes recorded in the original freeze log
+# against these files, and the verify scripts compare re-plotted figures byte for byte. Git must
+# therefore never convert their line endings (the CSV and JSON files were written with CRLF on
+# Windows). "-text" stores and checks them out exactly as committed, on every operating system.
+provenance/** -text
+results_sprint1/** -text
+results_sprint2/** -text
+deliverables/report/** -text
+deliverables/slides/** -text
+deliverables/build/figures/** -text
+*.png binary
+*.pdf binary
+*.docx binary
+*.pptx binary

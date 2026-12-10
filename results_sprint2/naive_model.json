@@ -1,0 +1,7 @@
+{
+ "family": "naive",
+ "variant": "train_mean",
+ "target": "ms",
+ "value_ms": 319.5725831311178,
+ "features_used": []
+}

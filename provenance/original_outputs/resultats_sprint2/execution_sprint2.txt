@@ -1,0 +1,10 @@
+python=3.13.5
+numpy=2.5.5
+matplotlib=3.11.2
+plateforme=Windows-11-10.0.26300-SP0
+processus=12
+duree_simulation_entrainement+validation_s=21.0
+duree_simulation_tests_A,_B,_sensibilite_s=16.5
+duree_simulation_verification_dimensionnement_s=8.2
+paquets_simules=196166974
+duree_totale_interne_s=50.6

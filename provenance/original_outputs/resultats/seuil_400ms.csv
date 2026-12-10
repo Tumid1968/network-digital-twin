@@ -1,0 +1,6 @@
+resultat,provenance,valeur,commentaire
+1. Seuil theorique M/M/1 (W = 400 ms),theorie,13.125,"lambda* = mu - 1/0,4 ; W < 400 ms ssi lambda < lambda*"
+2. Plus grand lambda de la grille principale avec delai simule moyen < 400 ms,simulation Python,13.0,premier lambda de la grille au-dessus : 14.0
+3a. Plus grand lambda (toutes series) dont l'IC95 est entierement sous 400 ms,simulation Python,13.0,IC95 Student sur les moyennes de replications
+3b. Plus petit lambda (toutes series) dont l'IC95 est entierement au-dessus de 400 ms,simulation Python,13.25,IC95 Student sur les moyennes de replications
+3c. Lambdas dont l'IC95 contient 400 ms (zone d'incertitude),simulation Python,13.125,le seuil experimental ne peut pas etre separe de ces points

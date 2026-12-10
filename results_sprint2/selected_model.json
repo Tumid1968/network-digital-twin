@@ -1,0 +1,47 @@
+{
+ "family": "linear_regression",
+ "variant": "LR3-normalized",
+ "target": "normalized",
+ "bases": [
+  "1",
+  "x",
+  "cs2*x",
+  "x^2",
+  "cs2*x^2"
+ ],
+ "coefficients": [
+  1.0059568196269792,
+  0.4947106250798378,
+  0.4955230681205379,
+  0.00020636062698436985,
+  0.0024099929421037003
+ ],
+ "features_used": [
+  "rho",
+  "cs2",
+  "mean_service_time_s"
+ ],
+ "trained_on": "train partition only (configuration means, equal weight)",
+ "selected_on": "validation MAE = 5.590 ms",
+ "training_domain": {
+  "rho_min": 0.09999999999999999,
+  "rho_max": 0.9500000000000001,
+  "capacities_bps": [
+   64000.0,
+   100000.0,
+   200000.0,
+   300000.0
+  ],
+  "cs2": [
+   0.0,
+   0.8312500000000003,
+   1.0
+  ],
+  "burst_size": [
+   1
+  ],
+  "mean_packet_size_bits": [
+   6400.0
+  ]
+ }
+}
